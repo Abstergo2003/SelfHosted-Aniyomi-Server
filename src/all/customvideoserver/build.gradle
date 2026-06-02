@@ -1,0 +1,8 @@
+ext {
+    extName = 'Abstergo Video Server'
+    extClass = '.CustomVideoServer'
+    extVersionCode = 4
+    isNsfw = false
+}
+
+apply from: "$rootDir/common.gradle"
